@@ -170,3 +170,15 @@ function updateStudySchedule() {
 }
 
 updateStudySchedule();
+
+//PERSONALIZED STUDENT GREETING
+function updateStudentGreeting() {
+    const greetingElement = document.getElementById("studentGreeting");
+    if (!greetingElement) return;
+
+    const savedProfile = JSON.parse(localStorage.getItem("studyflowProfile")) || {};
+
+    greetingElement.textContent = savedProfile.name || "Student";
+}
+
+updateStudentGreeting();
