@@ -1,0 +1,267 @@
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #0b1020;
+    color: #f1f5f9;
+}
+
+.app-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    background: #11182b;
+    padding: 28px 20px;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #263047;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 45px;
+}
+
+.logo-icon {
+    background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+    padding: 10px 13px;
+    border-radius: 12px;
+    font-size: 20px;
+}
+
+.logo h2 {
+    font-size: 21px;
+}
+
+.menu-heading {
+    color: #7f8ba5;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.nav-link {
+    color: #aab5ca;
+    text-decoration: none;
+    padding: 13px;
+    border-radius: 9px;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: white;
+    background: linear-gradient(90deg, #6336cf, #385ed8);
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    padding: 30px;
+    overflow-x: hidden;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.topbar h2 {
+    font-size: 24px;
+}
+
+.topbar p,
+.welcome-section p {
+    color: #94a3b8;
+    margin-top: 7px;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #7048d8;
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+}
+
+/* Welcome Section */
+.welcome-section {
+    background: linear-gradient(120deg, #30206c, #183e77);
+    padding: 32px;
+    border-radius: 18px;
+    margin-bottom: 28px;
+}
+
+.welcome-label {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+/* Statistics */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.stat-card,
+.dashboard-card {
+    background: #151e33;
+    border: 1px solid #263047;
+    border-radius: 15px;
+    padding: 23px;
+}
+
+.stat-card p {
+    color: #aab5ca;
+}
+
+.stat-card h2 {
+    font-size: 30px;
+    margin: 13px 0 7px;
+    color: #a78bfa;
+}
+
+.stat-card span {
+    font-size: 12px;
+    color: #8491a9;
+}
+
+/* Dashboard Cards */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 22px;
+}
+
+.card-heading {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.card-heading a {
+    color: #a78bfa;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 17px 0;
+    border-bottom: 1px solid #29334a;
+}
+
+.task-item h4 {
+    font-size: 14px;
+}
+
+.task-item p {
+    font-size: 12px;
+    color: #8491a9;
+    margin-top: 7px;
+}
+
+.priority {
+    font-size: 11px;
+    padding: 6px 10px;
+    border-radius: 20px;
+}
+
+.high {
+    color: #fb7185;
+    background: #442333;
+}
+
+.medium {
+    color: #fbbf24;
+    background: #44391e;
+}
+
+.low {
+    color: #4ade80;
+    background: #1c3d32;
+}
+
+/* Progress Circle */
+.progress-circle {
+    width: 155px;
+    height: 155px;
+    border-radius: 50%;
+    background: conic-gradient(
+        #8b5cf6 0% 75%,
+        #29334a 75% 100%
+    );
+    display: grid;
+    place-items: center;
+    margin: 25px auto;
+}
+
+.progress-circle > div {
+    background: #151e33;
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.progress-circle h2 {
+    font-size: 27px;
+}
+
+.progress-circle p,
+.progress-note {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.progress-note {
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    color: #64748b;
+    font-size: 12px;
+    margin-top: 35px;
+}

@@ -1,0 +1,76 @@
+
+#taskForm {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+#taskForm input,
+#taskForm select {
+    padding: 13px;
+    border-radius: 8px;
+    border: 1px solid #303b55;
+    background: #151e32;
+    color: white;
+    font-size: 14px;
+}
+
+#taskForm button {
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: #7657e8;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    margin-top: 15px;
+    background: #151e32;
+    border-radius: 10px;
+}
+
+.task-item.completed h3 {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.task-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.task-actions button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.complete-btn {
+    background: #236b50;
+    color: white;
+}
+
+.delete-btn {
+    background: #8c3545;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    #taskForm {
+        grid-template-columns: 1fr;
+    }
+
+    .task-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
