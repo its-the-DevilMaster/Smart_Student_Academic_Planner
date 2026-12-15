@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Exam Manager | StudyFlow</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <h2 class="logo">StudyFlow</h2>
+
+        <nav class="sidebar-nav">
+            <a href="../index.html">Dashboard</a>
+            <a href="tasks.html">My Tasks</a>
+            <a href="calendar.html">Calendar</a>
+            <a href="exams.html" class="active">Exams</a>
+            <a href="schedule.html">Study Schedule</a>
+            <a href="analytics.html">Analytics</a>
+            <a href="settings.html">Settings</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <h2>Exam Manager</h2>
+        </header>
+
+        <section class="welcome-section">
+            <h1>Manage Your Examinations</h1>
+            <p>Plan ahead and stay prepared for every exam.</p>
+        </section>
+
+        <section class="card">
+
+            <h2>Add a New Exam</h2>
+
+            <form id="examForm">
+
+                <input
+                    type="text"
+                    id="examName"
+                    placeholder="Exam name"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="examSubject"
+                    placeholder="Subject"
+                    required
+                >
+
+                <input
+                    type="date"
+                    id="examDate"
+                    required
+                >
+
+                <input
+                    type="time"
+                    id="examTime"
+                    required
+                >
+
+                <button type="submit">Add Exam</button>
+
+            </form>
+
+        </section>
+
+        <section class="card">
+
+            <h2>Upcoming Examinations</h2>
+
+            <div id="examList">
+                <p>No exams added yet.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="../js/storage.js"></script>
+<script src="../js/exams.js"></script>
+
+</body>
+</html>

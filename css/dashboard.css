@@ -183,3 +183,86 @@
         font-size: 9px;
     }
 }
+
+/* EXAM MANAGEMENT */
+
+#examForm {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+#examForm input {
+    padding: 13px;
+    border-radius: 8px;
+    border: 1px solid #303b55;
+    background: #151e32;
+    color: white;
+    font-size: 14px;
+}
+
+#examForm button {
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: #7657e8;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.exam-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    margin-top: 15px;
+    background: #151e32;
+    border-radius: 10px;
+}
+
+.exam-item p {
+    color: #aeb8d0;
+    margin-top: 6px;
+}
+
+.exam-countdown {
+    color: #b9a8ff;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.exam-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.exam-actions button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.edit-exam-btn {
+    background: #7657e8;
+    color: white;
+}
+
+.delete-exam-btn {
+    background: #8c3545;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    #examForm {
+        grid-template-columns: 1fr;
+    }
+
+    .exam-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

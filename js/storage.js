@@ -6,3 +6,11 @@ function getTasks() {
 function saveTasks(tasks) {
     localStorage.setItem("studyflowTasks", JSON.stringify(tasks));
 }
+
+function getExams() {
+    return JSON.parse(localStorage.getItem("studyflowExams")) || [];
+}
+
+function saveExams(exams) {
+    localStorage.setItem("studyflowExams", JSON.stringify(exams));
+}
