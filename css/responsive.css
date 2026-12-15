@@ -1,0 +1,215 @@
+
+/* ==========================================
+   STUDYFLOW - RESPONSIVE DESIGN
+========================================== */
+
+/* TABLETS AND SMALL LAPTOPS */
+@media (max-width: 1024px) {
+
+    .main-content {
+        padding: 25px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .welcome-section {
+        padding: 25px;
+    }
+}
+
+/* TABLETS */
+@media (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .sidebar {
+        width: 190px;
+        padding: 20px 12px;
+    }
+
+    .main-content {
+        margin-left: 190px;
+        width: calc(100% - 190px);
+        padding: 20px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome-section h1 {
+        font-size: 25px;
+    }
+
+    .welcome-section p {
+        font-size: 14px;
+    }
+
+    .calendar-weekdays,
+    .calendar-days {
+        gap: 5px;
+    }
+
+    .calendar-day {
+        min-height: 65px;
+        padding: 5px;
+    }
+
+    #taskForm,
+    #examForm,
+    #scheduleForm {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .settings-card {
+        padding: 20px;
+    }
+
+    .dashboard-card canvas {
+        max-height: 250px;
+    }
+}
+
+/* MOBILE PHONES */
+@media (max-width: 600px) {
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        position: relative;
+        padding: 15px;
+    }
+
+    .sidebar h2 {
+        margin-bottom: 12px;
+    }
+
+    .sidebar nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .sidebar nav a {
+        font-size: 12px;
+        padding: 8px 10px;
+    }
+
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+        padding: 15px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .stat-card {
+        padding: 15px;
+    }
+
+    .welcome-section {
+        padding: 20px;
+    }
+
+    .welcome-section h1 {
+        font-size: 22px;
+    }
+
+    .dashboard-card {
+        padding: 15px;
+    }
+
+    #taskForm,
+    #examForm,
+    #scheduleForm {
+        grid-template-columns: 1fr;
+    }
+
+    .task-item,
+    .exam-item,
+    .schedule-item {
+        padding: 15px;
+    }
+
+    .task-actions,
+    .exam-actions,
+    .schedule-actions {
+        flex-wrap: wrap;
+    }
+
+    .calendar-weekdays,
+    .calendar-days {
+        gap: 3px;
+    }
+
+    .calendar-weekdays div {
+        font-size: 11px;
+    }
+
+    .calendar-day {
+        min-height: 48px;
+        padding: 3px;
+        font-size: 12px;
+    }
+
+    .task-indicator {
+        width: 5px;
+        height: 5px;
+    }
+
+    .settings-card {
+        padding: 16px;
+    }
+
+    .setting-option {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .dashboard-card canvas {
+        max-height: 220px;
+    }
+}
+
+/* VERY SMALL PHONES */
+@media (max-width: 380px) {
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar nav a {
+        font-size: 11px;
+        padding: 7px;
+    }
+
+    .welcome-section h1 {
+        font-size: 19px;
+    }
+
+    .calendar-day {
+        min-height: 40px;
+        font-size: 10px;
+    }
+
+    .main-content {
+        padding: 12px;
+    }
+}

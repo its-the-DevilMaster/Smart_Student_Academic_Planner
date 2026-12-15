@@ -266,3 +266,521 @@
         align-items: flex-start;
     }
 }
+
+/* STUDY SCHEDULE MODULE */
+
+#scheduleForm {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+#scheduleForm input,
+#scheduleForm textarea {
+    padding: 13px;
+    border-radius: 8px;
+    border: 1px solid #303b55;
+    background: #151e32;
+    color: white;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+#scheduleForm textarea {
+    resize: vertical;
+}
+
+#scheduleForm button {
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: #7657e8;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.schedule-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    margin-top: 15px;
+    background: #151e32;
+    border-radius: 10px;
+}
+
+.schedule-item p {
+    color: #aeb8d0;
+    margin-top: 6px;
+}
+
+.schedule-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.schedule-actions button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.edit-session-btn {
+    background: #7657e8;
+    color: white;
+}
+
+.delete-session-btn {
+    background: #8c3545;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    #scheduleForm {
+        grid-template-columns: 1fr;
+    }
+
+    .schedule-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* ==============================
+   ANALYTICS MODULE
+================================ */
+
+.dashboard-section {
+    margin-top: 30px;
+}
+
+.dashboard-section > h2 {
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.dashboard-card canvas {
+    width: 100% !important;
+    max-height: 280px;
+    margin-top: 15px;
+}
+
+.dashboard-card #examOverview {
+    margin-top: 18px;
+    color: #aeb8d0;
+    line-height: 1.8;
+}
+
+.analytics-stat {
+    padding: 12px 0;
+    border-bottom: 1px solid #303b55;
+}
+
+.analytics-stat:last-child {
+    border-bottom: none;
+}
+
+.analytics-stat strong {
+    color: #ffffff;
+}
+
+@media (max-width: 768px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ==============================
+   SETTINGS MODULE
+================================ */
+
+.settings-card {
+    background: #151e32;
+    border: 1px solid #26334d;
+    border-radius: 14px;
+    padding: 25px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    max-width: 950px;
+}
+
+.settings-card h2 {
+    color: #ffffff;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.settings-card > p {
+    color: #aeb8d0;
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+#profileForm {
+    display: flex;
+    flex-direction: column;
+    max-width: 550px;
+    gap: 12px;
+}
+
+#profileForm label,
+.setting-option label {
+    color: #dce3f5;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#profileForm input,
+.setting-option select {
+    width: 100%;
+    padding: 13px;
+    border-radius: 8px;
+    border: 1px solid #303b55;
+    background: #0f172a;
+    color: #ffffff;
+    font-size: 14px;
+    outline: none;
+}
+
+#profileForm input:focus,
+.setting-option select:focus {
+    border-color: #7657e8;
+}
+
+.settings-card button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #7657e8;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    width: fit-content;
+}
+
+.settings-card button:hover {
+    opacity: 0.85;
+}
+
+.setting-option {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 18px 0;
+    border-top: 1px solid #303b55;
+}
+
+.setting-option h3 {
+    color: #ffffff;
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.setting-option p {
+    color: #aeb8d0;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.setting-option select {
+    max-width: 220px;
+}
+
+.settings-card .danger-btn {
+    background: #a6384d;
+}
+
+.app-info {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    color: #aeb8d0;
+    padding-top: 8px;
+}
+
+.app-info strong {
+    color: #ffffff;
+}
+
+@media (max-width: 600px) {
+    .settings-card {
+        padding: 18px;
+    }
+
+    .setting-option {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .setting-option select {
+        max-width: 100%;
+    }
+}
+
+/* ==========================================
+   STUDYFLOW - NEW LIGHT THEME
+   ========================================== */
+
+body.light-theme {
+    background: #F3F5FA;
+    color: #202B3C;
+}
+
+/* Main Content */
+
+body.light-theme .main-content {
+    background: #F3F5FA;
+    color: #202B3C;
+}
+
+/* Sidebar */
+
+body.light-theme .sidebar {
+    background: #FFFFFF;
+    border-right: 1px solid #D9DFE9;
+}
+
+body.light-theme .sidebar h2,
+body.light-theme .sidebar .logo {
+    color: #252F43;
+}
+
+body.light-theme .sidebar a {
+    color: #344054;
+}
+
+body.light-theme .sidebar a:hover,
+body.light-theme .sidebar a.active {
+    background: #EAE7FF;
+    color: #5539C8;
+}
+
+/* General Headings */
+
+body.light-theme h1,
+body.light-theme h2,
+body.light-theme h3,
+body.light-theme h4,
+body.light-theme h5,
+body.light-theme h6 {
+    color: #172033;
+}
+
+/* General Text */
+
+body.light-theme p,
+body.light-theme span,
+body.light-theme label,
+body.light-theme li,
+body.light-theme strong,
+body.light-theme small {
+    color: #344054;
+}
+
+/* Dashboard Welcome Section */
+
+body.light-theme .welcome-section {
+    background: linear-gradient(135deg, #E5E1FF, #DCEBFF);
+}
+
+body.light-theme .welcome-section h1,
+body.light-theme .welcome-section h2,
+body.light-theme .welcome-section p,
+body.light-theme .welcome-section span {
+    color: #202B3C;
+}
+
+/* Dashboard Cards */
+
+body.light-theme .stat-card,
+body.light-theme .dashboard-card,
+body.light-theme .settings-card,
+body.light-theme .calendar-card {
+    background: #FFFFFF;
+    color: #202B3C;
+    border: 1px solid #DCE2EC;
+    box-shadow: 0 4px 12px rgba(31, 41, 55, 0.06);
+}
+
+/* Task Management */
+
+body.light-theme .task-item,
+body.light-theme .task-row {
+    background: #FFFFFF;
+    color: #202B3C;
+    border: 1px solid #DCE2EC;
+}
+
+body.light-theme .task-item *,
+body.light-theme .task-row * {
+    color: #344054;
+}
+
+body.light-theme .task-item h3,
+body.light-theme .task-item h4,
+body.light-theme .task-row h3,
+body.light-theme .task-row h4 {
+    color: #172033;
+}
+
+/* Exam Management */
+
+body.light-theme .exam-item {
+    background: #FFFFFF;
+    color: #202B3C;
+    border: 1px solid #DCE2EC;
+}
+
+body.light-theme .exam-item * {
+    color: #344054;
+}
+
+body.light-theme .exam-item h3,
+body.light-theme .exam-item h4 {
+    color: #172033;
+}
+
+/* Study Schedule */
+
+body.light-theme .schedule-item {
+    background: #FFFFFF;
+    color: #202B3C;
+    border: 1px solid #DCE2EC;
+}
+
+body.light-theme .schedule-item * {
+    color: #344054;
+}
+
+body.light-theme .schedule-item h3,
+body.light-theme .schedule-item h4 {
+    color: #172033;
+}
+
+/* Calendar */
+
+body.light-theme .calendar-day {
+    background: #FFFFFF;
+    color: #202B3C;
+    border: 1px solid #DCE2EC;
+}
+
+body.light-theme .calendar-day .day-number {
+    color: #202B3C;
+}
+
+body.light-theme .calendar-day.today {
+    border: 2px solid #6D5CE7;
+}
+
+body.light-theme .calendar-day.selected {
+    background: #6D5CE7;
+    color: #FFFFFF;
+}
+
+body.light-theme .calendar-day.selected * {
+    color: #FFFFFF;
+}
+
+body.light-theme .selected-date-section {
+    background: #FFFFFF;
+    color: #202B3C;
+    border: 1px solid #DCE2EC;
+}
+
+body.light-theme .calendar-task {
+    background: #F1F0FF;
+    color: #202B3C;
+}
+
+/* Analytics */
+
+body.light-theme .analytics-stat {
+    border-color: #DCE2EC;
+    color: #344054;
+}
+
+body.light-theme .analytics-stat strong {
+    color: #172033;
+}
+
+/* Settings */
+
+body.light-theme .settings-card h2,
+body.light-theme .settings-card h3 {
+    color: #172033;
+}
+
+body.light-theme .settings-card p,
+body.light-theme .settings-card label {
+    color: #344054;
+}
+
+body.light-theme .setting-option {
+    border-color: #DCE2EC;
+}
+
+/* Forms */
+
+body.light-theme input,
+body.light-theme select,
+body.light-theme textarea {
+    background: #FFFFFF;
+    color: #202B3C;
+    border: 1px solid #B8C2D3;
+}
+
+body.light-theme input::placeholder,
+body.light-theme textarea::placeholder {
+    color: #64748B;
+}
+
+body.light-theme input:focus,
+body.light-theme select:focus,
+body.light-theme textarea:focus {
+    border-color: #6D5CE7;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(109, 92, 231, 0.12);
+}
+
+/* Buttons */
+
+body.light-theme button {
+    color: #FFFFFF;
+}
+
+body.light-theme .complete-btn,
+body.light-theme .edit-exam-btn,
+body.light-theme .edit-session-btn {
+    background: #6D5CE7;
+    color: #FFFFFF;
+}
+
+body.light-theme .delete-btn,
+body.light-theme .delete-exam-btn,
+body.light-theme .delete-session-btn {
+    background: #DC3545;
+    color: #FFFFFF;
+}
+
+/* Footer */
+
+body.light-theme footer {
+    color: #475569;
+}

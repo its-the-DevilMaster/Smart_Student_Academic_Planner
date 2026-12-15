@@ -3,6 +3,7 @@ const examForm = document.getElementById("examForm");
 const examList = document.getElementById("examList");
 
 let exams = getExams();
+let editingExamId = null;
 
 function displayExams() {
     examList.innerHTML = "";
@@ -12,7 +13,6 @@ function displayExams() {
         return;
     }
 
-    // Sort exams by date and time
     const sortedExams = [...exams].sort((a, b) => {
         return new Date(a.date + "T" + a.time) -
                new Date(b.date + "T" + b.time);
@@ -48,7 +48,6 @@ function displayExams() {
         const editButton = document.createElement("button");
         editButton.textContent = "Edit";
         editButton.className = "edit-exam-btn";
-
         editButton.addEventListener("click", () => {
             editExam(exam.id);
         });
@@ -56,13 +55,11 @@ function displayExams() {
         const deleteButton = document.createElement("button");
         deleteButton.textContent = "Delete";
         deleteButton.className = "delete-exam-btn";
-
         deleteButton.addEventListener("click", () => {
             deleteExam(exam.id);
         });
 
         actions.append(editButton, deleteButton);
-
         examElement.append(details, actions);
         examList.appendChild(examElement);
     });
@@ -70,9 +67,10 @@ function displayExams() {
 
 function getCountdown(date, time) {
     const examDate = new Date(date + "T" + time);
-    const difference = examDate.getTime() - Date.now();
+    const now = new Date();
+    const difference = examDate - now;
 
-    if (difference < 0) {
+    if (difference <= 0) {
         return "Exam completed / past";
     }
 
@@ -88,27 +86,44 @@ function getCountdown(date, time) {
 examForm.addEventListener("submit", function(event) {
     event.preventDefault();
 
-    const examDate = document.getElementById("examDate").value;
-    const examTime = document.getElementById("examTime").value;
-
-    const newExam = {
-        id: Date.now().toString(),
+    const examData = {
         name: document.getElementById("examName").value.trim(),
         subject: document.getElementById("examSubject").value.trim(),
-        date: examDate,
-        time: examTime
+        date: document.getElementById("examDate").value,
+        time: document.getElementById("examTime").value
     };
 
-    if (new Date(examDate + "T" + examTime) <= new Date()) {
+    if (!examData.name || !examData.subject ||
+        !examData.date || !examData.time) {
+        alert("Please fill in all required fields.");
+        return;
+    }
+
+    const examDateTime = new Date(examData.date + "T" + examData.time);
+
+    if (examDateTime <= new Date()) {
         alert("Please select a future exam date and time.");
         return;
     }
 
-    exams.push(newExam);
+    if (editingExamId) {
+        exams = exams.map(exam =>
+            exam.id === editingExamId
+                ? { ...exam, ...examData }
+                : exam
+        );
+    } else {
+        exams.push({
+            id: Date.now().toString(),
+            ...examData
+        });
+    }
 
     saveExams(exams);
-
+    editingExamId = null;
     examForm.reset();
+    examForm.querySelector("button[type='submit']").textContent =
+        "Add Exam";
 
     displayExams();
 });
@@ -116,26 +131,30 @@ examForm.addEventListener("submit", function(event) {
 function deleteExam(id) {
     exams = exams.filter(exam => exam.id !== id);
 
-    saveExams(exams);
+    if (editingExamId === id) {
+        editingExamId = null;
+        examForm.reset();
+        examForm.querySelector("button[type='submit']").textContent =
+            "Add Exam";
+    }
 
+    saveExams(exams);
     displayExams();
 }
 
 function editExam(id) {
     const exam = exams.find(item => item.id === id);
-
     if (!exam) return;
+
+    editingExamId = id;
 
     document.getElementById("examName").value = exam.name;
     document.getElementById("examSubject").value = exam.subject;
     document.getElementById("examDate").value = exam.date;
     document.getElementById("examTime").value = exam.time;
 
-    exams = exams.filter(item => item.id !== id);
-
-    saveExams(exams);
-
-    displayExams();
+    examForm.querySelector("button[type='submit']").textContent =
+        "Save Changes";
 
     document.getElementById("examName").focus();
 }

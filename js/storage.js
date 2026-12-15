@@ -14,3 +14,14 @@ function getExams() {
 function saveExams(exams) {
     localStorage.setItem("studyflowExams", JSON.stringify(exams));
 }
+
+function getSchedules() {
+    return JSON.parse(localStorage.getItem("studyflowSchedules")) || [];
+}
+
+function saveSchedules(schedules) {
+    localStorage.setItem(
+        "studyflowSchedules",
+        JSON.stringify(schedules)
+    );
+}

@@ -7,6 +7,7 @@
     <title>Smart Academic Planner</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
 </head>
 
 <body>
@@ -51,6 +52,7 @@
                 </div>
             </header>
 
+            <!-- Welcome Section -->
             <section class="welcome-section">
                 <div>
                     <p class="welcome-label">YOUR PERSONAL STUDY SPACE</p>
@@ -59,31 +61,31 @@
                 </div>
             </section>
 
-            <!-- Summary Cards -->
+            <!-- Task Summary Cards -->
             <section class="stats-grid">
 
                 <div class="stat-card">
                     <p>Total Tasks</p>
-                    <h2 id="totalTasks">12</h2>
+                    <h2 id="totalTasks">0</h2>
                     <span>Academic activities</span>
                 </div>
 
                 <div class="stat-card">
                     <p>Completed Tasks</p>
-                    <h2 id="completedTasks">8</h2>
+                    <h2 id="completedTasks">0</h2>
                     <span>Keep it up!</span>
                 </div>
 
                 <div class="stat-card">
-                    <p>Upcoming Exams</p>
-                    <h2 id="upcomingExams">3</h2>
+                    <p>Upcoming Tasks</p>
+                    <h2 id="upcomingTasks">0</h2>
                     <span>Prepare ahead</span>
                 </div>
 
                 <div class="stat-card">
-                    <p>Study Hours</p>
-                    <h2 id="studyHours">24h</h2>
-                    <span>This week</span>
+                    <p>Pending Tasks</p>
+                    <h2 id="pendingTasks">0</h2>
+                    <span>Keep moving forward</span>
                 </div>
 
             </section>
@@ -91,37 +93,17 @@
             <!-- Dashboard Content -->
             <section class="dashboard-grid">
 
+                <!-- Upcoming Tasks -->
                 <div class="dashboard-card">
                     <div class="card-heading">
                         <h3>Upcoming Tasks</h3>
                         <a href="pages/tasks.html">View All</a>
                     </div>
 
-                    <div class="task-item">
-                        <div>
-                            <h4>Mathematics Assignment</h4>
-                            <p>Due: Tomorrow</p>
-                        </div>
-                        <span class="priority high">High</span>
-                    </div>
-
-                    <div class="task-item">
-                        <div>
-                            <h4>Web Development Project</h4>
-                            <p>Due: 18 December</p>
-                        </div>
-                        <span class="priority medium">Medium</span>
-                    </div>
-
-                    <div class="task-item">
-                        <div>
-                            <h4>Physics Revision</h4>
-                            <p>Due: 20 December</p>
-                        </div>
-                        <span class="priority low">Low</span>
-                    </div>
+                    <div id="upcomingTasksList"></div>
                 </div>
 
+                <!-- Academic Progress -->
                 <div class="dashboard-card">
                     <div class="card-heading">
                         <h3>Academic Progress</h3>
@@ -130,7 +112,7 @@
 
                     <div class="progress-circle">
                         <div>
-                            <h2>75%</h2>
+                            <h2 id="progressText">0%</h2>
                             <p>Overall Progress</p>
                         </div>
                     </div>
@@ -142,15 +124,53 @@
 
             </section>
 
+            <!-- Today's Study Schedule -->
+            <section class="dashboard-section">
+
+                <h2>Today's Study Schedule</h2>
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <p>Total Sessions</p>
+                        <h2 id="totalSessions">0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <p>Today's Sessions</p>
+                        <h2 id="todaySessions">0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <p>Study Time Today</p>
+                        <h2 id="todayStudyTime">0h 0m</h2>
+                    </div>
+
+                </div>
+
+                <div class="dashboard-card">
+                    <div class="card-heading">
+                        <h3>Next Study Session</h3>
+                        <a href="pages/schedule.html">View Schedule</a>
+                    </div>
+
+                    <div id="nextStudySession">
+                        No upcoming study sessions.
+                    </div>
+                </div>
+
+            </section>
+
             <footer>
                 <p>© 2026 StudyFlow. Stay focused, achieve more.</p>
             </footer>
 
         </main>
     </div>
-    
+
     <script src="js/storage.js"></script>
     <script src="js/dashboard.js"></script>
-    
+    <script src="js/app.js"></script>
+
 </body>
 </html>
