@@ -1,11 +1,9 @@
-
 #taskForm {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 15px;
     margin-top: 20px;
 }
-
 #taskForm input,
 #taskForm select {
     padding: 13px;
@@ -25,7 +23,6 @@
     cursor: pointer;
     font-weight: bold;
 }
-
 .task-item {
     display: flex;
     justify-content: space-between;
@@ -74,9 +71,6 @@
         flex-direction: column;
     }
 }
-
-/* CALENDAR MODULE */
-
 .calendar-card {
     margin-top: 25px;
 }
@@ -183,9 +177,6 @@
         font-size: 9px;
     }
 }
-
-/* EXAM MANAGEMENT */
-
 #examForm {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -266,9 +257,6 @@
         align-items: flex-start;
     }
 }
-
-/* STUDY SCHEDULE MODULE */
-
 #scheduleForm {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -349,11 +337,6 @@
         align-items: flex-start;
     }
 }
-
-/* ==============================
-   ANALYTICS MODULE
-================================ */
-
 .dashboard-section {
     margin-top: 30px;
 }
@@ -403,11 +386,6 @@
         grid-template-columns: 1fr;
     }
 }
-
-/* ==============================
-   SETTINGS MODULE
-================================ */
-
 .settings-card {
     background: #151e32;
     border: 1px solid #26334d;
@@ -532,25 +510,14 @@
         max-width: 100%;
     }
 }
-
-/* ==========================================
-   STUDYFLOW - NEW LIGHT THEME
-   ========================================== */
-
 body.light-theme {
     background: #F3F5FA;
     color: #202B3C;
 }
-
-/* Main Content */
-
 body.light-theme .main-content {
     background: #F3F5FA;
     color: #202B3C;
 }
-
-/* Sidebar */
-
 body.light-theme .sidebar {
     background: #FFFFFF;
     border-right: 1px solid #D9DFE9;
@@ -570,9 +537,6 @@ body.light-theme .sidebar a.active {
     background: #EAE7FF;
     color: #5539C8;
 }
-
-/* General Headings */
-
 body.light-theme h1,
 body.light-theme h2,
 body.light-theme h3,
@@ -581,9 +545,6 @@ body.light-theme h5,
 body.light-theme h6 {
     color: #172033;
 }
-
-/* General Text */
-
 body.light-theme p,
 body.light-theme span,
 body.light-theme label,
@@ -592,9 +553,6 @@ body.light-theme strong,
 body.light-theme small {
     color: #344054;
 }
-
-/* Dashboard Welcome Section */
-
 body.light-theme .welcome-section {
     background: linear-gradient(135deg, #E5E1FF, #DCEBFF);
 }
@@ -605,9 +563,6 @@ body.light-theme .welcome-section p,
 body.light-theme .welcome-section span {
     color: #202B3C;
 }
-
-/* Dashboard Cards */
-
 body.light-theme .stat-card,
 body.light-theme .dashboard-card,
 body.light-theme .settings-card,
@@ -617,9 +572,6 @@ body.light-theme .calendar-card {
     border: 1px solid #DCE2EC;
     box-shadow: 0 4px 12px rgba(31, 41, 55, 0.06);
 }
-
-/* Task Management */
-
 body.light-theme .task-item,
 body.light-theme .task-row {
     background: #FFFFFF;
@@ -638,9 +590,6 @@ body.light-theme .task-row h3,
 body.light-theme .task-row h4 {
     color: #172033;
 }
-
-/* Exam Management */
-
 body.light-theme .exam-item {
     background: #FFFFFF;
     color: #202B3C;
@@ -655,9 +604,6 @@ body.light-theme .exam-item h3,
 body.light-theme .exam-item h4 {
     color: #172033;
 }
-
-/* Study Schedule */
-
 body.light-theme .schedule-item {
     background: #FFFFFF;
     color: #202B3C;
@@ -672,9 +618,6 @@ body.light-theme .schedule-item h3,
 body.light-theme .schedule-item h4 {
     color: #172033;
 }
-
-/* Calendar */
-
 body.light-theme .calendar-day {
     background: #FFFFFF;
     color: #202B3C;
@@ -708,9 +651,6 @@ body.light-theme .calendar-task {
     background: #F1F0FF;
     color: #202B3C;
 }
-
-/* Analytics */
-
 body.light-theme .analytics-stat {
     border-color: #DCE2EC;
     color: #344054;
@@ -719,9 +659,6 @@ body.light-theme .analytics-stat {
 body.light-theme .analytics-stat strong {
     color: #172033;
 }
-
-/* Settings */
-
 body.light-theme .settings-card h2,
 body.light-theme .settings-card h3 {
     color: #172033;
@@ -735,9 +672,6 @@ body.light-theme .settings-card label {
 body.light-theme .setting-option {
     border-color: #DCE2EC;
 }
-
-/* Forms */
-
 body.light-theme input,
 body.light-theme select,
 body.light-theme textarea {
@@ -758,9 +692,6 @@ body.light-theme textarea:focus {
     outline: none;
     box-shadow: 0 0 0 3px rgba(109, 92, 231, 0.12);
 }
-
-/* Buttons */
-
 body.light-theme button {
     color: #FFFFFF;
 }
@@ -778,9 +709,6 @@ body.light-theme .delete-session-btn {
     background: #DC3545;
     color: #FFFFFF;
 }
-
-/* Footer */
-
 body.light-theme footer {
     color: #475569;
 }
