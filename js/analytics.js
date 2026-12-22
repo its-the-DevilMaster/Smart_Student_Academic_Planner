@@ -3,8 +3,6 @@ const tasks = getTasks();
 const exams = getExams();
 const schedules = getSchedules();
 
-// SUMMARY STATISTICS
-
 const totalTasks = tasks.length;
 
 const completedTasks = tasks.filter(
@@ -31,9 +29,6 @@ document.getElementById("analyticsTotalSessions").textContent =
 document.getElementById("analyticsUpcomingExams").textContent =
     upcomingExams;
 
-
-// CHART 1: TASK COMPLETION
-
 const pendingTasks = totalTasks - completedTasks;
 
 new Chart(document.getElementById("taskChart"), {
@@ -57,9 +52,6 @@ new Chart(document.getElementById("taskChart"), {
         }
     }
 });
-
-
-// CHART 2: SUBJECT-WISE TASKS
 
 const subjectCounts = {};
 
@@ -102,9 +94,6 @@ new Chart(document.getElementById("subjectChart"), {
         }
     }
 });
-
-
-// CHART 3: STUDY HOURS ANALYSIS
 
 const weeklyHours = [0, 0, 0, 0, 0, 0, 0];
 
@@ -167,9 +156,6 @@ new Chart(document.getElementById("studyHoursChart"), {
         }
     }
 });
-
-
-// EXAM OVERVIEW
 
 const examOverview = document.getElementById("examOverview");
 
